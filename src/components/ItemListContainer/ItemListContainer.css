@@ -1,0 +1,183 @@
+.item-list-container {
+  padding: 2rem 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.welcome-message {
+  text-align: center;
+  color: #333;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  padding: 0 1rem;
+}
+
+.training-programs {
+  margin-top: 2rem;
+}
+
+.training-programs h3 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 2.5rem;
+  font-size: 1.8rem;
+  position: relative;
+  padding-bottom: 1rem;
+}
+
+.training-programs h3:after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background-color: #ff4d4d;
+}
+
+.programs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  padding: 1rem;
+}
+
+.program-card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid #eee;
+}
+
+.program-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.program-header {
+  padding: 1.5rem 1.5rem 1rem;
+  background: linear-gradient(135deg, #1a1a1a 0%, #333 100%);
+  color: white;
+  position: relative;
+}
+
+.program-header h4 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: white;
+}
+
+.program-level {
+  display: inline-block;
+  background-color: #ff4d4d;
+  color: white;
+  padding: 0.2rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
+.program-description {
+  padding: 1.5rem;
+  color: #555;
+  line-height: 1.7;
+  margin: 0;
+  flex-grow: 1;
+  border-bottom: 1px solid #eee;
+}
+
+.program-benefits {
+  padding: 1.5rem;
+  border-bottom: 1px solid #eee;
+}
+
+.program-benefits h5 {
+  margin: 0 0 0.8rem 0;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.program-benefits ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.program-benefits li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #555;
+}
+
+.program-benefits li:before {
+  content: '✓';
+  color: #ff4d4d;
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+}
+
+.program-footer {
+  padding: 1.2rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fafafa;
+}
+
+.program-duration {
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.program-button {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.program-button:hover {
+  background-color: #e63939;
+}
+
+@media (max-width: 768px) {
+  .programs-grid {
+    grid-template-columns: 1fr;
+    padding: 0.5rem;
+  }
+  
+  .item-list-container {
+    padding: 1rem 0.5rem;
+  }
+  
+  .welcome-message {
+    font-size: 1.7rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .training-programs h3 {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+  }
+  
+  .program-card {
+    margin-bottom: 1rem;
+  }
+}
